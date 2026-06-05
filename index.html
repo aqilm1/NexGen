@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A fully responsive, premium multi-section layout built with modern CSS Flexbox and Grid.">
+    <title>NexGen - Premium Web Solutions</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome (for icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. Header / Navbar -->
+    <header class="header" id="header">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-layer-group"></i> NexGen
+            </a>
+            
+            <nav class="navbar" id="navbar">
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="#hero" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="#features" class="nav-link">Services</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link btn-primary-outline">Contact Us</a></li>
+                </ul>
+            </nav>
+
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 2. Hero Section -->
+        <section id="hero" class="hero section">
+            <div class="hero-content">
+                <h1 class="hero-title">Shaping the Future of <span>Digital Experiences</span></h1>
+                <p class="hero-subtitle">We craft stunning, responsive, and performance-driven web solutions to elevate your brand.</p>
+                <div class="hero-actions">
+                    <a href="#portfolio" class="btn btn-primary">View Our Work <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#features" class="btn btn-secondary">Explore Services</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="glass-card element-1"><i class="fa-solid fa-code"></i></div>
+                <div class="glass-card element-2"><i class="fa-solid fa-rocket"></i></div>
+                <div class="glass-card element-3"><i class="fa-solid fa-bezier-curve"></i></div>
+                <div class="glow-orb"></div>
+            </div>
+        </section>
+
+        <!-- 3. Features / Services Section -->
+        <section id="features" class="features section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Our Capabilities</h2>
+                    <p class="section-description">Modern technologies blended with creative design to provide unparalleled services.</p>
+                </div>
+                
+                <!-- CSS Grid Used Here -->
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                        <h3>Mobile-First Design</h3>
+                        <p>Fully responsive layouts that look and perform beautifully on any screen size, starting from mobile devices.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-code"></i></div>
+                        <h3>Clean Code</h3>
+                        <p>Semantic HTML5, well-organized CSS3 routines, and optimized scripts for maintainability and speed.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                        <h3>Modern UI/UX</h3>
+                        <p>Incorporating glassmorphism, smooth animations, and premium typography for an engaging user experience.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fa-solid fa-gauge-high"></i></div>
+                        <h3>High Performance</h3>
+                        <p>Optimized assets and efficient layouts ensuring your app loads fast and feels incredibly snappy to users.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. About Preview Section -->
+        <section id="about" class="about section bg-alternate">
+            <div class="container about-container">
+                <div class="about-visual">
+                    <div class="about-image-wrapper">
+                        <!-- Abstract CSS Shapes representing our team/about -->
+                        <div class="shape shape-1"></div>
+                        <div class="shape shape-2"></div>
+                        <div class="shape shape-3"></div>
+                        <div class="about-badge">
+                            <span class="badge-number">10+</span>
+                            <span class="badge-text">Years of<br>Excellence</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="tagline">Who We Are</span>
+                    <h2 class="section-title text-left">Passionate Creators & Innovators</h2>
+                    <p>We are a forward-thinking digital agency specializing in crafting premium web experiences. Our team blends technical mastery with sophisticated visual design to create products that stand out.</p>
+                    <ul class="about-list">
+                        <li><i class="fa-solid fa-check-circle"></i> Award-winning interface design</li>
+                        <li><i class="fa-solid fa-check-circle"></i> State-of-the-art web architectures</li>
+                        <li><i class="fa-solid fa-check-circle"></i> Dedicated, expert-level support</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary mt-4">Discover More</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Portfolio Preview Section -->
+        <section id="portfolio" class="portfolio section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Selected Works</h2>
+                    <p class="section-description">A glimpse into our diverse suite of digital products and premium websites.</p>
+                </div>
+                
+                <div class="portfolio-grid">
+                    <div class="portfolio-item">
+                        <div class="portfolio-card-mockup cover-1"></div>
+                        <div class="portfolio-info">
+                            <h3>FinTech Dashboard</h3>
+                            <span>Web Application</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <div class="portfolio-card-mockup cover-2"></div>
+                        <div class="portfolio-info">
+                            <h3>Eco Lifestyle Store</h3>
+                            <span>E-Commerce</span>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <div class="portfolio-card-mockup cover-3"></div>
+                        <div class="portfolio-info">
+                            <h3>SaaS Platform</h3>
+                            <span>Marketing Site</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-center mt-5">
+                    <a href="#" class="btn btn-outline">View All Projects</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Contact CTA Section -->
+        <section id="contact" class="cta section">
+            <div class="cta-overlay glass-panel">
+                <div class="cta-content">
+                    <h2 class="cta-title">Ready to start your next big project?</h2>
+                    <p class="cta-subtitle">Let's discuss how we can turn your vision into a stunning digital reality.</p>
+                    <form class="cta-form" onsubmit="event.preventDefault();">
+                        <div class="input-group">
+                            <input type="email" placeholder="Enter your email address..." required>
+                            <button type="submit" class="btn btn-primary">Get in Touch</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 7. Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <i class="fa-solid fa-layer-group"></i> NexGen
+                </a>
+                <p>Crafting digital experiences that inspire and engage users worldwide.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fa-brands fa-github"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#features">Services</a></li>
+                    <li><a href="#portfolio">Our Work</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Documentation</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Cookie Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 NexGen Digital. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
